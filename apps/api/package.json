@@ -115,7 +115,7 @@
     "marked": "^14.1.2",
     "md5": "^2.3.0",
     "moment": "^2.29.4",
-    "mongoose": "^8.4.4",
+    "mongoose": "^8.24.10",
     "natural": "^7.0.7",
     "ollama-ai-provider": "^1.2.0",
     "parse-diff": "^0.11.1",
